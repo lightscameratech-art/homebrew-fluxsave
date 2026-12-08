@@ -1,6 +1,6 @@
 cask "fluxsave" do
-  version "1.5.1"
-  sha256 "f0d40f704c77b69e1325730c4e374fb60c18efa5aa47c0835be257cbe16f3a50"
+  version "1.5.2"
+  sha256 "6adb62a87b7e7ce4234f711bf7bc118c609bce1646fd53ba9f282023f513343c"
 
   url "https://github.com/lightscameratech-art/fluxsave/releases/download/v#{version}/FluxSave-#{version}-Mac-arm64.dmg"
   name "FluxSave"
